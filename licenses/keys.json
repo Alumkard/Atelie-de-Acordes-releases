@@ -1,5 +1,5 @@
 {
   "format": "atelie-keys-signed",
-  "payload": "{\"format\":\"atelie-keys\",\"version\":1,\"issuedAt\":1795703645029,\"keys\":[{\"h\":\"5964f48412edc66b826508ef3d8fc616ec36b1ea3cf626dc47ceac1fc3eaee3b\",\"exp\":1796957999999,\"rev\":true}]}",
-  "sig": "9jFSwVZoaCcBjhHZo2dW/8kow3Y/N7xQco1OKbu4jcP0OmDrrtJuPMnHboS+bSAizNptAK1QjKUVVDBMbJ5mCw=="
+  "payload": "{\"format\":\"atelie-keys\",\"version\":1,\"issuedAt\":1795713666413,\"keys\":[{\"h\":\"5964f48412edc66b826508ef3d8fc616ec36b1ea3cf626dc47ceac1fc3eaee3b\",\"exp\":1796957999999,\"rev\":true},{\"h\":\"e58c4235b6bfb65c147fff5ecddbb94bd75b7515be223d2257106acc44927234\",\"exp\":1827284399999}]}",
+  "sig": "wa88jMrXHoDWDhNy/gXR9HLmPMTjDTgGUwxoDubEe74i3kmDbIfhzEjVD6KtOxfgu/7UFQfXZB+ERCrQUDTZBw=="
 }
