@@ -1,5 +1,5 @@
 {
   "format": "atelie-keys-signed",
-  "payload": "{\"format\":\"atelie-keys\",\"version\":1,\"issuedAt\":1795713666413,\"keys\":[{\"h\":\"5964f48412edc66b826508ef3d8fc616ec36b1ea3cf626dc47ceac1fc3eaee3b\",\"exp\":1796957999999,\"rev\":true},{\"h\":\"e58c4235b6bfb65c147fff5ecddbb94bd75b7515be223d2257106acc44927234\",\"exp\":1827284399999}]}",
-  "sig": "wa88jMrXHoDWDhNy/gXR9HLmPMTjDTgGUwxoDubEe74i3kmDbIfhzEjVD6KtOxfgu/7UFQfXZB+ERCrQUDTZBw=="
+  "payload": "{\"format\":\"atelie-keys\",\"version\":1,\"issuedAt\":1795715410377,\"keys\":[{\"h\":\"5964f48412edc66b826508ef3d8fc616ec36b1ea3cf626dc47ceac1fc3eaee3b\",\"exp\":1796957999999,\"rev\":true},{\"h\":\"df3ca9c8648889215ccba333a43c9bd9138666add6b3a5183f392f999fae7e4a\",\"exp\":1827284399999},{\"h\":\"e58c4235b6bfb65c147fff5ecddbb94bd75b7515be223d2257106acc44927234\",\"exp\":1827284399999}]}",
+  "sig": "Y21/RAXXhFsIv0IRzj9ooK5oihd+HStf1PnI2gd89KYIWtHhEyhPjTMkLy/qIiLiniPspIObBpKEaGrd7SUFAg=="
 }
